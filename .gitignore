@@ -1,0 +1,50 @@
+# 二进制文件 / Binary files
+pgcli
+pgcli.exe
+pgcli-*
+
+# 构建输出 / Build output
+dist/
+*.exe
+*.so
+*.dylib
+
+# 测试覆盖率 / Test coverage
+*.out
+coverage.html
+
+# 依赖管理 / Dependency management
+vendor/
+
+# IDE 配置 / IDE config
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件 / OS files
+.DS_Store
+Thumbs.db
+
+# 敏感信息 / Sensitive information
+*.env
+*.env.local
+*.env.production
+.pgpass
+*.pem
+*.key
+*.crt
+config.local.*
+
+# 日志文件 / Log files
+*.log
+
+# 临时文件 / Temporary files
+tmp/
+temp/
+.tmp
+
+# 调试文件 / Debug files
+debug
+__debug_bin
